@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# The full topology archive is large; retrieve it from the source repository.
+InternetTopologyZoo-main.zip

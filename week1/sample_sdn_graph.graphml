@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d9" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d8" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d7" for="edge" attr.name="link_type" attr.type="string"/>
+<key id="d6" for="edge" attr.name="plane" attr.type="string"/>
+<key id="d5" for="node" attr.name="ip" attr.type="string"/>
+<key id="d4" for="node" attr.name="datapath_id" attr.type="long"/>
+<key id="d3" for="node" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="plane" attr.type="string"/>
+<key id="d1" for="node" attr.name="role" attr.type="string"/>
+<key id="d0" for="graph" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">week1_sample_sdn</data>
+<node id="c0">
+  <data key="d1">controller</data>
+  <data key="d2">control</data>
+  <data key="d3">Controller</data>
+</node>
+<node id="s1">
+  <data key="d1">switch</data>
+  <data key="d2">data</data>
+  <data key="d4">1</data>
+  <data key="d3">Switch 1</data>
+</node>
+<node id="h1">
+  <data key="d1">host</data>
+  <data key="d2">data</data>
+  <data key="d5">10.0.0.1</data>
+  <data key="d3">Host 1</data>
+</node>
+<node id="s2">
+  <data key="d1">switch</data>
+  <data key="d2">data</data>
+  <data key="d4">2</data>
+  <data key="d3">Switch 2</data>
+</node>
+<node id="h2">
+  <data key="d1">host</data>
+  <data key="d2">data</data>
+  <data key="d5">10.0.0.2</data>
+  <data key="d3">Host 2</data>
+</node>
+<node id="s3">
+  <data key="d1">switch</data>
+  <data key="d2">data</data>
+  <data key="d4">3</data>
+  <data key="d3">Switch 3</data>
+</node>
+<node id="h3">
+  <data key="d1">host</data>
+  <data key="d2">data</data>
+  <data key="d5">10.0.0.3</data>
+  <data key="d3">Host 3</data>
+</node>
+<node id="s4">
+  <data key="d1">switch</data>
+  <data key="d2">data</data>
+  <data key="d4">4</data>
+  <data key="d3">Switch 4</data>
+</node>
+<node id="h4">
+  <data key="d1">host</data>
+  <data key="d2">data</data>
+  <data key="d5">10.0.0.4</data>
+  <data key="d3">Host 4</data>
+</node>
+<edge source="c0" target="s1">
+  <data key="d6">control</data>
+  <data key="d7">control</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="c0" target="s2">
+  <data key="d6">control</data>
+  <data key="d7">control</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="c0" target="s3">
+  <data key="d6">control</data>
+  <data key="d7">control</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="c0" target="s4">
+  <data key="d6">control</data>
+  <data key="d7">control</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="s1" target="h1">
+  <data key="d6">data</data>
+  <data key="d7">access</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="s1" target="s2">
+  <data key="d6">data</data>
+  <data key="d7">inter-switch</data>
+  <data key="d8">1000</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="s1" target="s4">
+  <data key="d6">data</data>
+  <data key="d7">inter-switch</data>
+  <data key="d8">1000</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="s2" target="h2">
+  <data key="d6">data</data>
+  <data key="d7">access</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="s2" target="s3">
+  <data key="d6">data</data>
+  <data key="d7">inter-switch</data>
+  <data key="d8">1000</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="s3" target="h3">
+  <data key="d6">data</data>
+  <data key="d7">access</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+<edge source="s3" target="s4">
+  <data key="d6">data</data>
+  <data key="d7">inter-switch</data>
+  <data key="d8">1000</data>
+  <data key="d9">1.0</data>
+</edge>
+<edge source="s4" target="h4">
+  <data key="d6">data</data>
+  <data key="d7">access</data>
+  <data key="d8">1000</data>
+  <data key="d9">0.0</data>
+</edge>
+</graph></graphml>
